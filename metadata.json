@@ -1,0 +1,6 @@
+{
+  "name": "Markdown编辑器",
+  "description": "一个功能丰富、美观流畅的 Markdown 移动编辑器，支持实时预览、收藏、分类及垃圾桶管理等。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
